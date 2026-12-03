@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="1in" height="0.5in" viewBox="0 0 100 50" version="1.1">
+<sodipodi:namedview id="nv"/>
+<g id="copper0" transform="translate(5,5) rotate(10)">
+<g id="copper1">
+<circle id="connector0pin" cx="10" cy="10" r="5" fill="none" stroke="#f7bd13" stroke-width="2"/>
+<rect id="connector1pin" x="30" y="5" width="10" height="10" fill="#f7bd13" transform="matrix(1 0 0 1 2 3)"/>
+<path d="M 50 10 L 60 20 C 61 22 63 24 65 26 Q 70 30 75 35 A 5 5 0 0 1 80 40 z m 1 1 h 5 v 5 s 1 2 3 4 t 5 5 Z" stroke="black" stroke-width="1" fill="none"/>
+<polygon points="0,0 10,0 10,10" fill="black"/>
+<polyline points="20,20 30,30 40,20" stroke="black" fill="none"/>
+<line x1="0" y1="40" x2="90" y2="40" stroke="black" stroke-width="0.5"/>
+<ellipse cx="85" cy="10" rx="4" ry="2" fill="black"/>
+<text x="10" y="45" font-family="'Droid Sans'" font-size="5" fill="#000000">U1</text>
+</g>
+</g>
+</svg>
